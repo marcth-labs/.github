@@ -15,3 +15,8 @@ a claim to be more than one. The repositories here say so themselves.
 An auditable, agent-implemented, human-approved delivery pipeline. An agent
 credential writes and commits; a human credential approves and merges; neither
 can do the other's job, and the whole trail verifies offline from a clone.
+
+#### [laravel-rust-playground](https://github.com/marcth-labs/laravel-rust-playground)
+
+A Docker-isolated sandbox for learning Rust and Laravel Rust, modeled after
+the developer workflow and CI gates in `proving-ground`.
